@@ -1,6 +1,6 @@
 # Hi, I'm Affan
 
-Data and ML engineer in Lahore, Pakistan. 1.5 years building production pipelines
+Data and ML engineer in Pakistan. 1.5 years building production pipelines
 for two US sports data companies; now building AI agents that show where every
 number came from. Final-year BS Data Science at NUST (graduating June 2027).
 Open to remote forward deployed, ML and data engineering roles.
